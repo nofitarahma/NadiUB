@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Background rounded warm -->
+    <path
+        android:fillColor="#FFF3E8"
+        android:pathData="M8,8 L64,8 Q64,8 64,8 L64,64 Q64,64 64,64 L8,64 Q8,64 8,64 L8,8 Q8,8 8,8 Z"/>
+
+    <!-- Atap toko -->
+    <path
+        android:fillColor="#F37A1F"
+        android:pathData="M14,34 L36,18 L58,34 Z"/>
+
+    <!-- Badan toko -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,34 L52,34 L52,56 L20,56 Z"/>
+
+    <!-- Pintu -->
+    <path
+        android:fillColor="#A4B6C3"
+        android:pathData="M30,42 L42,42 L42,56 L30,56 Z"/>
+
+    <!-- Jendela kiri -->
+    <path
+        android:fillColor="#FFF3E8"
+        android:strokeColor="#A4B6C3"
+        android:strokeWidth="1.5"
+        android:pathData="M23,38 L29,38 L29,44 L23,44 Z"/>
+
+    <!-- Jendela kanan -->
+    <path
+        android:fillColor="#FFF3E8"
+        android:strokeColor="#A4B6C3"
+        android:strokeWidth="1.5"
+        android:pathData="M43,38 L49,38 L49,44 L43,44 Z"/>
+
+    <!-- Cerobong / detail atap -->
+    <path
+        android:fillColor="#393939"
+        android:pathData="M33,18 L39,18 L39,26 L33,26 Z"/>
+
+    <!-- Tanda pintu bulat -->
+    <path
+        android:fillColor="#F37A1F"
+        android:pathData="M36,49m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+
+</vector>

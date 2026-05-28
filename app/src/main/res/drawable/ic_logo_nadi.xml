@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Lingkaran latar belakang warm -->
+    <path
+        android:fillColor="#FFF3E8"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+
+    <!-- Huruf N - garis kiri -->
+    <path
+        android:strokeColor="#393939"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M35,80 L35,40"
+        android:fillColor="#00000000"/>
+
+    <!-- Huruf N - garis diagonal -->
+    <path
+        android:strokeColor="#F37A1F"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M35,40 L85,80"
+        android:fillColor="#00000000"/>
+
+    <!-- Huruf N - garis kanan -->
+    <path
+        android:strokeColor="#393939"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M85,80 L85,40"
+        android:fillColor="#00000000"/>
+
+    <!-- Titik aksen oranye di tengah diagonal -->
+    <path
+        android:fillColor="#F37A1F"
+        android:pathData="M60,60m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+
+</vector>
